@@ -1,0 +1,45 @@
+name: Update GitSkin Telemetry
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "gitskin.config.json"
+      - "scripts/generate-gitskin.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-gitskin:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Regenerate Terminal GitSkin SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-gitskin.mjs --fetch
+
+      - name: Commit updated SVG assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          if git diff --staged --quiet; then
+            echo "No telemetry changes detected."
+          else
+            git commit -m "chore(gitskin): refresh terminal telemetry SVGs"
+            git push
+          fi

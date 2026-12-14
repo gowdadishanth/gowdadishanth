@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="82" viewBox="0 0 880 82" role="img" aria-label="Terminal Footer Signal">
+  
+  <defs>
+    <pattern id="foot-scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.24"/>
+    </pattern>
+    <pattern id="foot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#294735" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <linearGradient id="foot-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF66"/>
+      <stop offset="100%" stop-color="#FFB000"/>
+    </linearGradient>
+    <linearGradient id="foot-topglow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF66" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF66" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFB000" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="foot-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.12; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @keyframes sweep { 0% { transform: translateY(-10px); opacity: 0; } 20% { opacity: 0.35; } 80% { opacity: 0.35; } 100% { transform: translateY(270px); opacity: 0; } }
+    .cursor { animation: blink 1.1s steps(1, end) infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .sweep { animation: sweep 7s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .pulse, .sweep { animation: none; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="81" rx="8" fill="#070B09" stroke="#1C3828" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="80" rx="7.5" fill="url(#foot-scanlines)"/>
+  <line x1="20" y1="1" x2="860" y2="1" stroke="url(#foot-topglow)" stroke-width="1"/>
+
+  <text x="24" y="34" class="mono" font-size="12" fill="#00FF66" font-weight="700">dishanth@mainframe:~$</text>
+  <text x="185.20000000000002" y="34" class="mono" font-size="12" fill="#D9F7E6">echo &quot;Open to collaborations &amp; high-impact engineering&quot;</text>
+  <rect class="cursor" x="587.2" y="23" width="8" height="13" fill="#00FF66"/>
+
+  <text x="24" y="61" class="mono" font-size="10.5" fill="#628771">SOURCE: GITHUB_API_LIVE (@gowdadishanth)</text>
+  <text x="856" y="61" text-anchor="end" class="mono" font-size="10.5" fill="#33D17A">LAST_SYNC: 2026-12-14 07:42 UTC</text>
+</svg>

@@ -1,0 +1,87 @@
+{
+  "username": "gowdadishanth",
+  "displayName": "Dishanth P I",
+  "handle": "gowdadishanth@github",
+  "role": "AI & Data Science Engineer",
+  "location": "India // IST (UTC+5:30)",
+  "status": "ONLINE // BUILDING AI SYSTEMS",
+  "shellPrompt": "dishanth@mainframe:~$",
+  "theme": "phosphor",
+  "bio": {
+    "mission": "Building governed AI analytics, geospatial intel, and full-stack tools.",
+    "currently": "Shipping Lucid_SQL, SIH-2026 systems, and autonomous agent workflows.",
+    "focus": "Data engineering, LLM agents, DuckDB/FastAPI, and TypeScript apps."
+  },
+  "repoDescriptionOverrides": {
+    "satya-dristi": "SIH-2026 geospatial intelligence & verification platform.",
+    "mini-satquery": "Lightweight TypeScript query engine for satellite datasets.",
+    "satya-dristi-earth": "Earth observation and spatial analytics pipeline in Python."
+  },
+  "stack": [
+    {
+      "category": "CORE",
+      "items": ["Python", "TypeScript", "JavaScript", "SQL", "HTML/CSS"]
+    },
+    {
+      "category": "AI & DATA",
+      "items": ["Pydantic AI", "DuckDB", "sqlglot", "LLM Agents", "Data Science"]
+    },
+    {
+      "category": "FRAMEWORKS",
+      "items": ["FastAPI", "Streamlit", "React", "Next.js", "Node.js"]
+    },
+    {
+      "category": "INFRA",
+      "items": ["Git", "GitHub Actions", "Docker", "Linux", "REST APIs"]
+    }
+  ],
+  "fallbackStats": {
+    "publicRepos": 12,
+    "followers": 1,
+    "following": 2,
+    "totalStars": 2,
+    "totalForks": 0,
+    "recentCommits": 3,
+    "accountYears": 1,
+    "languages": [
+      { "name": "Python", "percent": 60.0, "count": 3 },
+      { "name": "TypeScript", "percent": 20.0, "count": 1 },
+      { "name": "JavaScript", "percent": 20.0, "count": 1 }
+    ],
+    "featuredRepos": [
+      {
+        "name": "satya-dristi",
+        "description": "SIH-2026 geospatial intelligence & verification platform.",
+        "language": "Python",
+        "stars": 1,
+        "forks": 0
+      },
+      {
+        "name": "Lucid_SQL",
+        "description": "Governed natural-language analytics with Pydantic AI, DuckDB & FastAPI.",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0
+      },
+      {
+        "name": "contribution-log",
+        "description": "A lightweight record of meaningful open-source contributions and lessons learned.",
+        "language": "Markdown",
+        "stars": 0,
+        "forks": 0
+      },
+      {
+        "name": "portfolio",
+        "description": "Personal portfolio — Dishanth P I | AI & Data Science Engineer",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0
+      }
+    ]
+  },
+  "socials": {
+    "github": "https://github.com/gowdadishanth",
+    "portfolio": "https://github.com/gowdadishanth/portfolio",
+    "email": "mailto:gowdadishanth2002@gmail.com"
+  }
+}

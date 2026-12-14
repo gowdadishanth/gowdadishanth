@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" role="img" aria-label="Loaded Tech Stack Kernel Modules">
+  
+  <defs>
+    <pattern id="stack-scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.24"/>
+    </pattern>
+    <pattern id="stack-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#294735" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <linearGradient id="stack-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF66"/>
+      <stop offset="100%" stop-color="#FFB000"/>
+    </linearGradient>
+    <linearGradient id="stack-topglow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF66" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF66" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFB000" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="stack-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.12; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @keyframes sweep { 0% { transform: translateY(-10px); opacity: 0; } 20% { opacity: 0.35; } 80% { opacity: 0.35; } 100% { transform: translateY(270px); opacity: 0; } }
+    .cursor { animation: blink 1.1s steps(1, end) infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .sweep { animation: sweep 7s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .pulse, .sweep { animation: none; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="879" height="213" rx="10" fill="#070B09" stroke="#1C3828" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="212" rx="9.5" fill="url(#stack-grid)"/>
+  <!-- Terminal Header Bar -->
+  <path d="M 1 10.5 Q 1 1 10.5 1 L 869.5 1 Q 879 1 879 10.5 L 879 32 L 1 32 Z" fill="#0C130F"/>
+  <line x1="1" y1="32" x2="879" y2="32" stroke="#1C3828" stroke-width="1"/>
+  <rect x="40" y="31.5" width="800" height="1" fill="url(#stack-topglow)"/>
+  <circle cx="20" cy="16.5" r="4.5" fill="#FF5F56" fill-opacity="0.85"/>
+  <circle cx="36" cy="16.5" r="4.5" fill="#FFBD2E" fill-opacity="0.85"/>
+  <circle cx="52" cy="16.5" r="4.5" fill="#27C93F" fill-opacity="0.85"/>
+  <text x="440" y="20.5" text-anchor="middle" class="mono" font-size="11.5" fill="#628771" letter-spacing="0.6">lsmod | grep tech_stack</text>
+  <text x="864" y="20.5" text-anchor="end" class="mono" font-size="10.5" fill="#33D17A" opacity="0.85">KERNEL_READY</text>
+  <!-- HUD Corner Brackets -->
+  <path d="M 10 46 L 10 39 L 17 39" fill="none" stroke="#00FF66" stroke-width="1.3" opacity="0.65"/>
+  <path d="M 863 39 L 870 39 L 870 46" fill="none" stroke="#00FF66" stroke-width="1.3" opacity="0.65"/>
+  <path d="M 10 197 L 10 204 L 17 204" fill="none" stroke="#00FF66" stroke-width="1.3" opacity="0.65"/>
+  <path d="M 863 204 L 870 204 L 870 197" fill="none" stroke="#00FF66" stroke-width="1.3" opacity="0.65"/>
+  
+  <rect x="1" y="32" width="878" height="181" rx="0" fill="url(#stack-scanlines)" pointer-events="none"/>
+
+  <text x="28" y="52" class="mono" font-size="12" fill="#00FF66" font-weight="700">$ cat /proc/modules --format=matrix</text>
+  
+  <text x="28" y="71" class="mono" font-size="11" fill="#FFB000" font-weight="700">[CORE]</text>
+  
+    <rect x="148" y="56" width="64" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="180" y="71" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">Python</text>
+    <rect x="220" y="56" width="92" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="266" y="71" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">TypeScript</text>
+    <rect x="320" y="56" width="92" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="366" y="71" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">JavaScript</text>
+    <rect x="420" y="56" width="42" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="441" y="71" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">SQL</text>
+    <rect x="470" y="56" width="78" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="509" y="71" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">HTML/CSS</text>
+  <text x="28" y="103" class="mono" font-size="11" fill="#FFB000" font-weight="700">[AI &amp; DATA]</text>
+  
+    <rect x="148" y="88" width="100" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="198" y="103" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">Pydantic AI</text>
+    <rect x="256" y="88" width="64" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="288" y="103" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">DuckDB</text>
+    <rect x="328" y="88" width="71" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="363.5" y="103" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">sqlglot</text>
+    <rect x="407" y="88" width="92" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="453" y="103" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">LLM Agents</text>
+    <rect x="507" y="88" width="107" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="560.5" y="103" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">Data Science</text>
+  <text x="28" y="135" class="mono" font-size="11" fill="#FFB000" font-weight="700">[FRAMEWORKS]</text>
+  
+    <rect x="148" y="120" width="71" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="183.5" y="135" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">FastAPI</text>
+    <rect x="227" y="120" width="85" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="269.5" y="135" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">Streamlit</text>
+    <rect x="320" y="120" width="56" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="348" y="135" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">React</text>
+    <rect x="384" y="120" width="71" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="419.5" y="135" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">Next.js</text>
+    <rect x="463" y="120" width="71" height="22" rx="4" fill="#0C130F" stroke="#00FF66" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="498.5" y="135" text-anchor="middle" class="mono" font-size="11" fill="#D9F7E6">Node.js</text>
+  <text x="28" y="167" class="mono" font-size="11" fill="#FFB000" font-weight="700">[INFRA]</text>
+  
+    <rect x="148" y="152" width="42" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="169" y="167" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">Git</text>
+    <rect x="198" y="152" width="121" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="258.5" y="167" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">GitHub Actions</text>
+    <rect x="327" y="152" width="64" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="359" y="167" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">Docker</text>
+    <rect x="399" y="152" width="56" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="427" y="167" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">Linux</text>
+    <rect x="463" y="152" width="85" height="22" rx="4" fill="#0C130F" stroke="#1C3828" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="505.5" y="167" text-anchor="middle" class="mono" font-size="11" fill="#33D17A">REST APIs</text>
+</svg>
