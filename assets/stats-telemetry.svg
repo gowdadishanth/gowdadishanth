@@ -87,14 +87,14 @@
   
   <text x="462" y="89" class="mono" font-size="11.5" fill="#D9F7E6">Python</text>
   <rect x="572" y="80" width="212" height="10" rx="2" fill="#101A14" stroke="#1C3828" stroke-width="0.8"/>
-  <rect x="572" y="80" width="127" height="10" rx="2" fill="url(#stats-bar)"/>
-  <text x="852" y="89" text-anchor="end" class="mono" font-size="11" fill="#33D17A">60.0%</text>
-  <text x="462" y="116" class="mono" font-size="11.5" fill="#D9F7E6">TypeScript</text>
+  <rect x="572" y="80" width="106" height="10" rx="2" fill="url(#stats-bar)"/>
+  <text x="852" y="89" text-anchor="end" class="mono" font-size="11" fill="#33D17A">50.0%</text>
+  <text x="462" y="116" class="mono" font-size="11.5" fill="#D9F7E6">JavaScript</text>
   <rect x="572" y="107" width="212" height="10" rx="2" fill="#101A14" stroke="#1C3828" stroke-width="0.8"/>
-  <rect x="572" y="107" width="42" height="10" rx="2" fill="#33D17A"/>
-  <text x="852" y="116" text-anchor="end" class="mono" font-size="11" fill="#33D17A">20.0%</text>
-  <text x="462" y="143" class="mono" font-size="11.5" fill="#D9F7E6">JavaScript</text>
+  <rect x="572" y="107" width="71" height="10" rx="2" fill="#33D17A"/>
+  <text x="852" y="116" text-anchor="end" class="mono" font-size="11" fill="#33D17A">33.3%</text>
+  <text x="462" y="143" class="mono" font-size="11.5" fill="#D9F7E6">TypeScript</text>
   <rect x="572" y="134" width="212" height="10" rx="2" fill="#101A14" stroke="#1C3828" stroke-width="0.8"/>
-  <rect x="572" y="134" width="42" height="10" rx="2" fill="#FFB000"/>
-  <text x="852" y="143" text-anchor="end" class="mono" font-size="11" fill="#33D17A">20.0%</text>
+  <rect x="572" y="134" width="35" height="10" rx="2" fill="#FFB000"/>
+  <text x="852" y="143" text-anchor="end" class="mono" font-size="11" fill="#33D17A">16.7%</text>
 </svg>
